@@ -1,0 +1,9 @@
+# Flask requirements for local + cloud deployment
+Flask
+Flask-SQLAlchemy
+Flask-Login
+python-dotenv
+Werkzeug
+psycopg2-binary
+requests
+pytz
